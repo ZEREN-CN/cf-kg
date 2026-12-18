@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "kgcheckin",
+  "name": "cfkg",
   "main": "src/index.js",
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat"],
@@ -20,7 +20,7 @@
   "kv_namespaces": [
     {
       "binding": "KG_KV",
-      "id": "REPLACE_WITH_KV_NAMESPACE_ID"
+      "id": "bb14f0eba7a3401c85439275e72a8b59"
     }
   ]
 }
